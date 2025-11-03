@@ -1,0 +1,9 @@
+existingSecret:
+  name: "mongodb-secret"
+  key: "CONNECTION_URI" ## this comes from our secrets file for mongo above.
+serviceMonitor:
+  enabled: true
+  interval: 30s
+  scrapeTimeout: 10s
+  additionalLabels:
+     release: prometheus 
